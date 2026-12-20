@@ -1,0 +1,7 @@
+{
+  "name": "listenify-discord",
+  "version": "1.0.0",
+  "description": "Discord server architect and community management for Listenify",
+  "type": "module",
+  "private": true
+}
