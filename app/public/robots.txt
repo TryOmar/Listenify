@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://listenify-live.vercel.app/sitemap.xml
